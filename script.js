@@ -663,44 +663,77 @@ hacer un plan que nunca hacemos.
 surpriseContent.appendChild(card);
 }
 
-/* =========================================
-DÍA 9: MUSEO DE NOSOTROS
-========================================= */
-
-function showGallery() {
-const gallery = createElement("div", "memory-gallery");
-
-const memories = [
-{
-image: "imagenes/foto-1.jpg",
-title: "Un lugar",
-description: "Un lugar que forma parte de nuestra historia."
-},
-{
-image: "imagenes/foto-2.jpg",
-title: "Un momento",
-description: "Uno de esos recuerdos que me gusta volver a mirar."
-},
-{
-image: "imagenes/foto-3.jpg",
-title: "Nosotros",
-description: "Una foto que merece estar en este pequeño museo."
-}
+// Piezas del mural. "pos" es el lugar en la pared (no se cambia).
+// type: photo, note, ticket, clip o sticker
+// fix: wine, green, cream (pines) o tape (cinta). Sin fix = sin pin.
+// rot = inclinación en grados. dx/dy = pequeño desplazamiento en px.
+const muralPieces = [
+{ type: "photo", pos: "a", src: "imagenes/PONER-AQUI-FOTO-1.jpg", caption: "", fix: "wine", rot: -2 },
+{ type: "note", pos: "b", text: "[Escribir acá una frase o un recuerdo breve]", tone: "cream", fix: "green", rot: 2.5 },
+{ type: "sticker", pos: "c", text: "✦", rot: 8, dx: -6, dy: 10 },
+{ type: "photo", pos: "d", src: "imagenes/PONER-AQUI-FOTO-2.jpg", caption: "", fix: "cream", rot: 3 },
+{ type: "ticket", pos: "e", label: "[ETIQUETA]", text: "[texto corto]", fix: "tape", rot: -3 },
+{ type: "photo", pos: "g", src: "imagenes/PONER-AQUI-FOTO-3.jpg", caption: "", fix: "green", rot: -3 },
+{ type: "photo", pos: "h", src: "imagenes/PONER-AQUI-FOTO-4.jpg", caption: "", fix: "wine", rot: 2 },
+{ type: "note", pos: "i", text: "[Escribir acá una frase o un recuerdo breve]", tone: "beige", fix: "wine", rot: -1.5 },
+{ type: "photo", pos: "j", src: "imagenes/PONER-AQUI-FOTO-5.jpg", caption: "", fix: "cream", rot: 2 },
+{ type: "clip", pos: "k", text: "[recorte corto]", fix: "tape", rot: -2.5 },
+{ type: "note", pos: "l", text: "[Escribir acá una frase o un recuerdo breve]", tone: "wine", fix: "cream", rot: 1.5 },
+{ type: "sticker", pos: "m", text: "✳", rot: -10, dx: 6, dy: -6 }
 ];
 
-memories.forEach(memory => {
-const item = createElement("div", "memory-item");
+function showGallery() {
+const wall = createElement("div", "mural-wall");
+const grid = createElement("div", "mural-grid");
 
-item.innerHTML = `
-<div class="memory-photo">
-<img src="${memory.image}" alt="${memory.title}">
+muralPieces.forEach(piece => {
+const classes = [
+"mural-piece",
+`piece-${piece.type}`,
+`pos-${piece.pos}`
+];
+
+if (piece.fix) {
+classes.push(`fix-${piece.fix}`);
+}
+
+if (piece.tone) {
+classes.push(`tone-${piece.tone}`);
+}
+
+const element = createElement(
+piece.type === "photo" ? "figure" : "div",
+classes.join(" ")
+);
+
+element.style.setProperty("--rot", `${piece.rot || 0}deg`);
+element.style.setProperty("--dx", `${piece.dx || 0}px`);
+element.style.setProperty("--dy", `${piece.dy || 0}px`);
+
+if (piece.type === "photo") {
+element.innerHTML = `
+<div class="photo-frame">
+<img
+src="${piece.src}"
+alt="Recuerdo"
+onerror="this.style.display='none'"
+>
 </div>
-<h3>${memory.title}</h3>
-<p>${memory.description}</p>
+${piece.caption ? `<figcaption>${piece.caption}</figcaption>` : ""}
 `;
+} else if (piece.type === "ticket") {
+element.innerHTML = `
+<span class="ticket-label">${piece.label}</span>
+<span class="ticket-text">${piece.text}</span>
+`;
+} else {
+element.textContent = piece.text;
+}
 
-gallery.appendChild(item);
+grid.appendChild(element);
 });
+
+wall.appendChild(grid);
 
 const note = createElement(
 "p",
@@ -708,7 +741,7 @@ const note = createElement(
 "Este museo todavía tiene algunas piezas por descubrir."
 );
 
-surpriseContent.append(gallery, note);
+surpriseContent.append(wall, note);
 }
 
 /* =========================================

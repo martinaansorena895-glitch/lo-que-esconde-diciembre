@@ -206,14 +206,13 @@ const card = createElement("div", "song-card");
 
 card.innerHTML = `
 <div class="song-cover">
-<span>AM</span>
-<small>ARCTIC MONKEYS</small>
+<img src="portadas/i wanna be yours.png" alt="Portada de I Wanna Be Yours">
 </div>
 
 <p class="song-label">A SONG FOR YOU</p>
 
 <h2>I Wanna Be Yours</h2>
-<p class="song-artist">Arctic Monkeys · AM</p>
+<p class="song-artist">Arctic Monkeys</p>
 
 <a
 class="music-button"

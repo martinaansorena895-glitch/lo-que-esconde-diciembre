@@ -915,98 +915,39 @@ font-style: italic;
 }
 
 /* =========================================
-DÍA 11: PLAYLIST / SOUNDTRACK
+DÍA 11: BANDA SONORA
 ========================================= */
 
-/* Contenedor general */
-
-.playlist,
-.wrapped-card {
+.playlist {
 width: 100%;
 max-width: 680px;
-margin: 0 auto;
-padding: 35px 30px;
-background: #354438;
-color: #f5f0e7;
-text-align: left;
-border: 1px solid #b5a58d;
-box-shadow: 4px 8px 22px rgba(53, 68, 56, 0.12);
-}
-
-.playlist > p,
-.wrapped-card > p {
-color: #d8c8ad;
-}
-
-/* Encabezados */
-
-.playlist h2,
-.wrapped-card h2 {
-margin-top: 15px;
-font-size: clamp(32px, 6vw, 48px);
-font-weight: normal;
-letter-spacing: -1px;
-line-height: 1.15;
-}
-
-.playlist .wrapped-label,
-.wrapped-card .wrapped-label {
-color: #d8c8ad;
-}
-
-.wrapped-subtitle {
-color: #d8c8ad;
-font-style: italic;
-margin-top: 10px;
-}
-
-.wrapped-decoration {
-margin: 25px 0;
-font-size: 30px;
-color: #d8c8ad;
-}
-
-/* Lista de canciones */
-
-.playlist,
-.track-list {
+margin: 25px auto;
 display: flex;
 flex-direction: column;
+gap: 18px;
 }
 
-.playlist-item,
-.track {
-display: flex;
-align-items: center;
-gap: 17px;
+.playlist-item {
 width: 100%;
-min-width: 0;
-padding: 20px 0;
-border-top: 1px solid rgba(245, 240, 231, 0.25);
+display: grid;
+grid-template-columns: 100px minmax(0, 1fr);
+align-items: center;
+gap: 16px;
+padding: 15px;
+box-sizing: border-box;
+background: #f5f0e7;
+border: 1px solid #d9cebd;
+border-radius: 8px;
+text-align: left;
 }
-
-/* Número de canción */
-
-.playlist-item > span:first-child,
-.track-number {
-flex: 0 0 22px;
-color: #d8c8ad;
-font-size: 13px;
-}
-
-/* Portadas */
 
 .album-art {
-position: relative;
-flex: 0 0 90px;
-width: 90px;
-height: 90px;
+width: 100px;
+height: 100px;
 overflow: hidden;
-display: flex;
-align-items: center;
-justify-content: center;
-background: #eee5d7;
-color: #354438;
+background: #d9cebd;
+border-radius: 4px;
+flex-shrink: 0;
 }
 
 .album-art img {
@@ -1014,64 +955,72 @@ display: block;
 width: 100%;
 height: 100%;
 object-fit: cover;
-object-position: center;
 }
 
-/* Información de cada canción */
-
-.song-information,
-.track-info {
-flex: 1;
+.song-information {
 min-width: 0;
-text-align: left;
+width: 100%;
+display: flex;
+flex-direction: column;
+gap: 5px;
 overflow-wrap: break-word;
 }
 
-.song-information h3,
-.track-info h3 {
-margin: 0 0 5px;
-color: #f5f0e7;
-font-size: 17px;
-font-weight: normal;
-line-height: 1.35;
-}
-
-.song-information p,
-.track-info p {
+.song-information h3 {
 margin: 0;
-color: #d8c8ad;
-font-size: 12px;
-line-height: 1.5;
+color: #354438;
+font-family: inherit;
+font-size: 17px;
+line-height: 1.3;
+font-weight: 600;
+word-break: normal;
+overflow-wrap: break-word;
 }
 
-.song-information .song-album,
-.track-info small {
-display: block;
-margin-top: 4px;
-color: #b5a58d;
-font-size: 11px;
-}
-
-.song-note,
-.track-info .track-note {
-margin-top: 10px;
-color: #eee5d7;
+.song-artist {
+margin: 0;
+color: #6b3439;
 font-size: 13px;
-line-height: 1.75;
-font-style: italic;
+line-height: 1.4;
 }
 
-/* Cierre */
+.song-album {
+margin: 0;
+color: #8a806f;
+font-size: 11px;
+line-height: 1.4;
+}
 
-.playlist-footer,
-.wrapped-footer {
-margin-top: 25px;
-padding-top: 20px;
-border-top: 1px solid rgba(245, 240, 231, 0.25);
-text-align: center;
+.song-note {
+grid-column: 1 / -1;
+margin: 0;
+padding-top: 12px;
+border-top: 1px solid #d9cebd;
+color: #514b40;
+font-size: 13px;
+line-height: 1.6;
+overflow-wrap: break-word;
+}
+
+@media (max-width: 480px) {
+.playlist-item {
+grid-template-columns: 82px minmax(0, 1fr);
+gap: 12px;
+padding: 12px;
+}
+
+.album-art {
+width: 82px;
+height: 82px;
+}
+
+.song-information h3 {
+font-size: 15px;
+}
+
+.song-note {
 font-size: 12px;
-font-style: italic;
-color: #d8c8ad;
+}
 }
 
 /* =========================================

@@ -704,14 +704,16 @@ DÍA 11: BANDA SONORA
 
 const soundtrack = [
 {
+cover: "portadas/i wanna be yours.jpeg"
 title: "I Wanna Be Yours",
-artist: "Arctic Monkeys",
+artist: "Arctic Monkeys"
 album: "IWBY",
 year: "2013",
 note: "La canción que me hizo acordar de aquel momento."
 },
 
 {
+cover: "portadas/enamorado tuyo.jpeg"
 title: "Enamorado Tuyo",
 artist: "El cuarteto de Nos",
 album: "ILY",
@@ -720,6 +722,7 @@ note: "Una canción que me recuerda a cuando, el año pasado, trabajamos juntos 
 },
 
 {
+cover: "portadas/shivers.jpeg"
 title: "Shivers",
 artist: "Ed Sheeran",
 album: "SH",
@@ -728,6 +731,7 @@ note: "Odio a Ed Sheeran, pero esta canción me recueeda a un momento especifico
 },
 
 {
+cover: "portadas/nosotros.jpeg"
 title: "Nosotros",
 artist: "Babasonicos",
 album: "US",
@@ -736,6 +740,7 @@ note: "Esta es una canción que me recuerda más a nuestro primer año, pero tam
 },
 
 {
+cover: "portadas/songbird.jpeg"
 title: "Songbird",
 artist: "Oasis",
 album: "SB",
@@ -766,7 +771,7 @@ ${String(index + 1).padStart(2, "0")}
 </span>
 
 <div class="album-art">
-<span>${song.album}</span>
+<img src="${song.cover}" alt= "Portada de ${song.title}>
 </div>
 
 <div class="track-info">

@@ -94,7 +94,11 @@ title: "Hoy te cuido yo",
 type: "spa",
 text: "Por un día, la única tarea que tenés es relajarte y disfrutar."
 },
-null,
+{
+title: "Abrí cuando…",
+type: "envelopes",
+text: "Preparé algo para distintos momentos."
+},
 {
 title: "Un regalo especial",
 type: "physical15",
@@ -860,6 +864,47 @@ surpriseContent.innerHTML = `
 }
 
 /* =========================================
+DÍA 14: ABRÍ CUANDO…
+========================================= */
+function showEnvelopes() {
+surpriseContent.innerHTML = `
+<div class="envelopes-gift">
+<p class="envelopes-label">FOR THE RIGHT MOMENT</p>
+
+<p class="envelopes-intro">
+Cada sobre tiene su propia ocasión.
+Guardalos y abrilos cuando realmente
+los necesites.
+</p>
+
+<div class="envelopes-row">
+<div class="envelope-mini">
+<span>Abrí cuando</span>
+<strong>me extrañes</strong>
+</div>
+<div class="envelope-mini">
+<span>Abrí cuando</span>
+<strong>tengas un día complicado</strong>
+</div>
+<div class="envelope-mini">
+<span>Abrí cuando</span>
+<strong>necesites reírte</strong>
+</div>
+<div class="envelope-mini">
+<span>Abrí cuando</span>
+<strong>quieras sentirte acompañado</strong>
+</div>
+</div>
+
+<p class="envelopes-note">
+Los sobres no están acá: te los doy en persona.
+</p>
+</div>
+`;
+}
+
+
+/* =========================================
 DÍA 15: regalo fisico
 ========================================= */
 function showPhysical15() {
@@ -1011,6 +1056,10 @@ showInvitation();
 break;
 case "spa":
 showSpa();
+break;
+
+case "envelopes":
+showEnvelopes();
 break;
 
 case "physical15":

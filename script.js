@@ -741,45 +741,47 @@ const soundtrack = [
 {
 title: "I Wanna Be Yours",
 artist: "Arctic Monkeys",
-year:"2012",
-cover: "portadas/i wanna be yours.jpeg",
+album: "I Wanna Be Yours",
+year: "2013",
+cover: "portadas/i wanna be yours.png",
 note: "La canción que me hizo acordar de aquel momento."
 },
 
 {
 title: "Enamorado Tuyo",
-artist: "El cuarteto de Nos",
-cover: "portadas/enamorado tuyo.jpeg",
+artist: "El Cuarteto de Nos",
+album: "Porfiado",
 year: "2012",
-note: "Una canción que me recuerda a cuando, el año pasado, trabajamos juntos en tu cuarto mientras la escuchabamos."
+cover: "portadas/enamorado tuyo.jpg",
+note: "Una canción que me recuerda a cuando, el año pasado, trabajamos juntos en tu cuarto mientras la escuchábamos."
 },
 
 {
-
 title: "Shivers",
 artist: "Ed Sheeran",
-cover: "portadas/shivers.jpeg",
+album: "=",
 year: "2021",
-note: "Odio a Ed Sheeran, pero esta canción me recueeda a un momento especifico: estaba sonando antes de que entraramos al show de Candlelights. Yo estaba super emocionada, me sentia linda y muy feliz de estar contigo y compartit ese momento contigo."
+cover: "portadas/shivers.jpeg",
+note: "Odio a Ed Sheeran, pero esta canción me recuerda a un momento específico: estaba sonando antes de que entráramos al show de Candlelights. Yo estaba súper emocionada, me sentía linda y muy feliz de estar contigo y compartir ese momento contigo."
 },
 
 {
 title: "Nosotros",
-artist: "Babasonicos",
-cover: "portadas/nosotros.jpeg",
-year: "2008",
-note: "Esta es una canción que me recuerda más a nuestro primer año, pero también me recuerda que, aunque tengamos defectos, nos elegimos todos los dias. "
+artist: "Babasónicos",
+album: "Anoche",
+year: "2005",
+cover: "portadas/nosotros .jpeg",
+note: "Esta es una canción que me recuerda más a nuestro primer año, pero también me recuerda que, aunque tengamos defectos, nos elegimos todos los días."
 },
 
 {
-
 title: "Songbird",
 artist: "Oasis",
-cover: "portadas/songbird.jpeg",
+album: "Heathen Chemistry",
 year: "2002",
-note: "Y como no puede faltar: Oasis. Esta canción puede que no la conozcas tanto, pero expresa mi admiración y mi amor hacia ti. "
+cover: "portadas/songbird.jpeg",
+note: "Y como no puede faltar: Oasis. Esta canción puede que no la conozcas tanto, pero expresa mi admiración y mi amor hacia ti."
 }
-
 ];
 
 function showPlaylist() {
@@ -795,7 +797,7 @@ ${soundtrack.map(song => `
 <div class="album-art">
 <img
 src="${song.cover}"
-alt="Portada del álbum ${song.album}"
+alt="Portada de ${song.album}"
 >
 </div>
 
@@ -803,9 +805,8 @@ alt="Portada del álbum ${song.album}"
 <h3>${song.title}</h3>
 <p class="song-artist">${song.artist}</p>
 <p class="song-album">${song.album} · ${song.year}</p>
-</div>
-
 <p class="song-note">${song.note}</p>
+</div>
 
 </div>
 `).join("")}

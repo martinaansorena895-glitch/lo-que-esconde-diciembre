@@ -804,15 +804,15 @@ alt="Portada de ${song.album}"
 <h3>${song.title}</h3>
 <p class="song-artist">${song.artist}</p>
 <p class="song-album">${song.album} · ${song.year}</p>
-<p class="song-note">${song.note}</p>
 </div>
+
+<p class="song-note">${song.note}</p>
 
 </div>
 `).join("")}
 </div>
 `;
 }
-
 
 
 /* =========================================

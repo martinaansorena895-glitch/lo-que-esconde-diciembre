@@ -704,46 +704,43 @@ DÍA 11: BANDA SONORA
 
 const soundtrack = [
 {
-cover: "portadas/i wanna be yours.jpeg"
 title: "I Wanna Be Yours",
-artist: "Arctic Monkeys"
-album: "IWBY",
-year: "2013",
+artist: "Arctic Monkeys",
+year:"2012",
+cover: "portadas/i wanna be yours.jpeg",
 note: "La canción que me hizo acordar de aquel momento."
 },
 
 {
-cover: "portadas/enamorado tuyo.jpeg"
 title: "Enamorado Tuyo",
 artist: "El cuarteto de Nos",
-album: "ILY",
+cover: "portadas/enamorado tuyo.jpeg",
 year: "2012",
 note: "Una canción que me recuerda a cuando, el año pasado, trabajamos juntos en tu cuarto mientras la escuchabamos."
 },
 
 {
-cover: "portadas/shivers.jpeg"
+
 title: "Shivers",
 artist: "Ed Sheeran",
-album: "SH",
+cover: "portadas/shivers.jpeg",
 year: "2021",
 note: "Odio a Ed Sheeran, pero esta canción me recueeda a un momento especifico: estaba sonando antes de que entraramos al show de Candlelights. Yo estaba super emocionada, me sentia linda y muy feliz de estar contigo y compartit ese momento contigo."
 },
 
 {
-cover: "portadas/nosotros.jpeg"
 title: "Nosotros",
 artist: "Babasonicos",
-album: "US",
+cover: "portadas/nosotros.jpeg",
 year: "2008",
 note: "Esta es una canción que me recuerda más a nuestro primer año, pero también me recuerda que, aunque tengamos defectos, nos elegimos todos los dias. "
 },
 
 {
-cover: "portadas/songbird.jpeg"
+
 title: "Songbird",
 artist: "Oasis",
-album: "SB",
+cover: "portadas/songbird.jpeg",
 year: "2002",
 note: "Y como no puede faltar: Oasis. Esta canción puede que no la conozcas tanto, pero expresa mi admiración y mi amor hacia ti. "
 }

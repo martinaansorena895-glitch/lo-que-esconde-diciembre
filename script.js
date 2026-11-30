@@ -218,43 +218,43 @@ const quizQuestions = [
 question: "¿Cuál es una de mis bandas favoritas?",
 options: ["Oasis", "Coldplay", "The Killers"],
 correct: 0,
-correctMessage: "",
-incorrectMessage: ""
+correctMessage: "Cómo me conoces!",
+incorrectMessage: "¿Cómo no vas a saber que era Oasis?"
 },
 {
 question: "¿Qué país me gustaría conocer?",
 options: ["Italia", "Inglaterra", "Grecia"],
 correct: 1,
-correctMessage: "",
-incorrectMessage: ""
+correctMessage: "Si! Algun día tenemos que ir",
+incorrectMessage: "Noo, el lugar que quiero conocer es donde nacieron los cantantes de oasis, Inglaterra!" 
 },
 {
 question: "¿Qué es algo que más valore en vos cuando te conocí?",
 options: ["Lo lindo que sos", "Tu inteligencia", "Tu sentido del humor"],
 correct: 1,
-correctMessage: "",
-incorrectMessage: ""
+correctMessage: "Exacto! Me llamo la atención tu inteligencia y la forma en la que te expresabas",
+incorrectMessage: "Lo primero que me di cuenta, es de que eras un chico muy maduro e inteligente y eso fue algo que me enamoró"
 },
 {
 question: "¿Qué comida me hace acordar a nosotros?",
 options: ["Lemon pie", "Brownies", "Cookies"],
 correct: 0,
-correctMessage: "",
-incorrectMessage: ""
+correctMessage: "Obvio! Nuestro postre favorito",
+incorrectMessage: "Casi!, obvio es el Lemon Pie" 
 },
 {
 question: "¿Qué lugar me gusta más en Montevideo?",
 options: ["Punta Carretas", "Carrasco", "Ciudad Vieja"],
 correct: 2,
-correctMessage: "",
-incorrectMessage: ""
+correctMessage: "Me hace recordar a nosotros",
+incorrectMessage: "Es un lugar muy lindo, pero nada se compara a Ciudad Vieja!"
 },
 {
 question: "¿Qué tipo de películas ODIO?",
 options: ["Comedias románticas", "Terror", "Misterio"],
 correct: 1,
-correctMessage: "",
-incorrectMessage: ""
+correctMessage: "Exactamente, pero solo las banco si las miro contigo",
+incorrectMessage: "Me gusta mucho en realidad!, tenemos que mira alguna"
 },
 {
 question: "¿Qué cosa me cuesta más elegir?",
@@ -265,8 +265,8 @@ options: [
 "Todas las anteriores"
 ],
 correct: 3,
-correctMessage: "",
-incorrectMessage: ""
+correctMessage: "EY, que malo... pero tenés razón, soy muy complicada para elegir cualquier cosa",
+incorrectMessage: "SI, pero soy complicada para elegir las otras también"
 }
 ];
 

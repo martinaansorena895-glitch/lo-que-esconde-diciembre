@@ -29,99 +29,103 @@ REGALOS
 ========================================= */
 
 const surprises = [
-
-  surprises[1] = {
+{
 title: "La bienvenida",
 type: "letter",
 text: "Hola mi Amor, bienvenido a diciembre. Durante los próximos 24 días vas a encontrar algunas sorpresas preparadas especialmente para vos."
 },
-surprises[2] = {
+{
 title: "Una canción que me recuerda a vos",
 type: "song",
 text: "Hay canciones que quedan asociadas a un recuerdo, y esta es una de ellas."
 },
-surprises[3] = {
+{
 title: "¿Cuánto me conocés?",
 type: "quiz",
 text: "Llegó el momento de comprobar que tanto me prestás atención."
 },
-surprises[4] = {
+{
 title: "Una salida al cine",
 type: "voucher",
 text: "Este vale es por una salida al cine juntos. Vos elegís la película y yo invito."
 },
-surprises[5] = {
+{
 title: "Un regalo para todos los días",
 type: "physical",
 text: "Un regalo para que uses en tu día a día. Espero que te guste."
 },
-surprises[6] = {
+{
 title: "Cosas que hacés sin darte cuenta",
 type: "reveal",
 text: "Hay un montón de cosas tuyas que me encantan. Hoy te cuento algunas."
 },
-surprises[7] = {
+{
 title: "Elegí tu aventura",
 type: "adventure",
 text: "Esta vez vos decidís."
 },
-surprises[8] = {
+{
 title: "Una misión para diciembre",
 type: "mission",
 text: "Hoy tenés una misión. No es difícil, pero quiero que la cumplas."
 },
-surprises[9] = {
+{
 title: "El museo de nosotros",
 type: "gallery",
 text: "Una pequeña colección de recuerdos, lugares y momentos nuestros."
 },
-surprises[10] = {
+{
 title: "Algo para estrenar",
-type: "physical",
+type: "outfit",
 text: "Bueno, este es tu segundo regalo físico de diciembre. Vas a tener que pedirmelo a mi..."
 },
-surprises[11] = {
+{
 title: "La banda sonora de nosotros",
 type: "playlist",
 text: "Algunas canciones que me hacen acordar a distintos momentos nuestros."
 },
-surprises[12] = {
+{
 title: "Una merienda especial",
 type: "invitation",
 text: "Esta vez te invito yo. Te espero para compartir una merienda especial."
 },
-surprises[13] = {
+{
 title: "Hoy te cuido yo",
 type: "spa",
 text: "Por un día, la única tarea que tenés es relajarte y disfrutar."
 },
-surprises[15] = {
+null,
+{
 title: "Un regalo especial",
 type: "physical15",
 text: "Elegí algo para vos y tengo muchas ganas de que lo descubras."
 },
-surprises[16] = {
+{
 title: "Un recuerdo en movimiento",
 type: "video",
 text: "Hay momentos que me gustaría poder guardar para siempre. Este es uno de ellos."
 },
-surprises[17] = {
+{
 title: "Un plan para mañana",
 type: "baking",
 text: "Tenemos una misión pendiente: preparar algo rico juntos."
 },
-surprises[21] = {
+null,
+null,
+null,
+{
 title: "Una cena para nosotros",
 type: "dinner",
 text: "Esta noche está organizada para nosotros dos. Yo me encargo de preparar todo."
 },
-surprises[24] = {
+null,
+null,
+{
 title: "La última sorpresa",
 type: "final",
 text: "Llegamos al final de diciembre. Pero quería dejarte algo más antes de terminar."
-};
-
-
+}
+];
 
 /* =========================================
 ABRIR CALENDARIO

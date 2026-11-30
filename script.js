@@ -29,67 +29,98 @@ REGALOS
 ========================================= */
 
 const surprises = [
-{
+
+  surprises[1] = {
 title: "La bienvenida",
 type: "letter",
 text: "Hola mi Amor, bienvenido a diciembre. Durante los próximos 24 días vas a encontrar algunas sorpresas preparadas especialmente para vos."
 },
-{
+surprises[2] = {
 title: "Una canción que me recuerda a vos",
 type: "song",
 text: "Hay canciones que quedan asociadas a un recuerdo, y esta es una de ellas."
 },
-{
+surprises[3] = {
 title: "¿Cuánto me conocés?",
 type: "quiz",
 text: "Llegó el momento de comprobar que tanto me prestás atención."
 },
-{
+surprises[4] = {
 title: "Una salida al cine",
 type: "voucher",
 text: "Este vale es por una salida al cine juntos. Vos elegís la película y yo invito."
 },
-{
+surprises[5] = {
 title: "Un regalo para todos los días",
 type: "physical",
 text: "Un regalo para que uses en tu día a día. Espero que te guste."
 },
-{
+surprises[6] = {
 title: "Cosas que hacés sin darte cuenta",
 type: "reveal",
 text: "Hay un montón de cosas tuyas que me encantan. Hoy te cuento algunas."
 },
-{
+surprises[7] = {
 title: "Elegí tu aventura",
 type: "adventure",
 text: "Esta vez vos decidís."
 },
-{
+surprises[8] = {
 title: "Una misión para diciembre",
 type: "mission",
 text: "Hoy tenés una misión. No es difícil, pero quiero que la cumplas."
 },
-{
+surprises[9] = {
 title: "El museo de nosotros",
 type: "gallery",
 text: "Una pequeña colección de recuerdos, lugares y momentos nuestros."
 },
-{
+surprises[10] = {
 title: "Algo para estrenar",
 type: "physical",
 text: "Bueno, este es tu segundo regalo físico de diciembre. Vas a tener que pedirmelo a mi..."
 },
-{
+surprises[11] = {
 title: "La banda sonora de nosotros",
 type: "playlist",
 text: "Algunas canciones que me hacen acordar a distintos momentos nuestros."
 },
-{
+surprises[12] = {
 title: "Una merienda especial",
 type: "invitation",
 text: "Esta vez te invito yo. Te espero para compartir una merienda especial."
-}
-];
+},
+surprises[13] = {
+title: "Hoy te cuido yo",
+type: "spa",
+text: "Por un día, la única tarea que tenés es relajarte y disfrutar."
+},
+surprises[15] = {
+title: "Un regalo especial",
+type: "physical15",
+text: "Elegí algo para vos y tengo muchas ganas de que lo descubras."
+},
+surprises[16] = {
+title: "Un recuerdo en movimiento",
+type: "video",
+text: "Hay momentos que me gustaría poder guardar para siempre. Este es uno de ellos."
+},
+surprises[17] = {
+title: "Un plan para mañana",
+type: "baking",
+text: "Tenemos una misión pendiente: preparar algo rico juntos."
+},
+surprises[21] = {
+title: "Una cena para nosotros",
+type: "dinner",
+text: "Esta noche está organizada para nosotros dos. Yo me encargo de preparar todo."
+},
+surprises[24] = {
+title: "La última sorpresa",
+type: "final",
+text: "Llegamos al final de diciembre. Pero quería dejarte algo más antes de terminar."
+};
+
 
 
 /* =========================================
@@ -806,6 +837,118 @@ CON AMOR, MARTI
 surpriseContent.appendChild(card);
 }
 
+/* =========================================
+DÍA 13: Spa
+========================================= */
+function showSpa() {
+surpriseTitle.textContent = "Hoy te cuido yo";
+surpriseText.textContent =
+"Hoy preparamos un momento para desconectar de todo.";
+
+surpriseContent.innerHTML = `
+<div class="spa-gift">
+<h3>Tu día de relax</h3>
+<p>Skincare, masajes, cuidado de manos, uñas y música.</p>
+<p>Por un rato, no hay nada de qué preocuparse.</p>
+<p>Hoy me encargo yo.</p>
+</div>
+`;
+}
+
+/* =========================================
+DÍA 15: regalo fisico
+========================================= */
+function showPhysical15() {
+surpriseTitle.textContent = "Un regalo especial";
+surpriseText.textContent =
+"Hay algo que elegí especialmente para vos.";
+
+surpriseContent.innerHTML = `
+<div class="physical-card">
+<p>Un pequeño misterio que vas a tener que descubrir.</p>
+<p>Espero que te guste.</p>
+<p>Con cariño, Marti.</p>
+</div>
+`;
+}
+
+/* =========================================
+DÍA 16:video
+========================================= */
+function showVideo() {
+surpriseTitle.textContent = "Un recuerdo en movimiento";
+surpriseText.textContent =
+"Un recuerdo para guardar y volver a mirar.";
+
+surpriseContent.innerHTML = `
+<div class="video-gift">
+<video controls playsinline preload="metadata">
+<source src="videos/recuerdo.mp4" type="video/mp4">
+Tu navegador no puede reproducir este video.
+</video>
+
+<a href="videos/recuerdo.mp4" download="Un-recuerdo-para-vos.mp4">
+Guardar este recuerdo
+</a>
+</div>
+`;
+}
+
+/* =========================================
+DÍA 17:Medialunas
+========================================= */
+function showBaking() {
+surpriseTitle.textContent = "Un plan para mañana";
+surpriseText.textContent =
+"Tenemos algo rico que preparar.";
+
+surpriseContent.innerHTML = `
+<div class="baking-gift">
+<h3>Nuestra próxima misión</h3>
+<p>Preparar medialunas juntos.</p>
+<p>Después las disfrutamos y compartimos el resultado.</p>
+<p>La cocina nos espera.</p>
+</div>
+`;
+}
+
+/* =========================================
+DÍA 21:cena
+========================================= */
+function showDinner() {
+surpriseTitle.textContent = "Una cena para nosotros";
+surpriseText.textContent =
+"Esta noche quiero que disfrutemos de algo especial.";
+
+surpriseContent.innerHTML = `
+<div class="dinner-gift">
+<h3>Una noche especial</h3>
+<p>Una cena preparada por mí, en casa.</p>
+<p>Una mesa para dos y una noche para disfrutar juntos.</p>
+<p>Vos solamente tenés que venir.</p>
+</div>
+`;
+}
+
+/* =========================================
+DÍA 24:final
+========================================= */
+function showFinal() {
+surpriseTitle.textContent = "La última sorpresa";
+surpriseText.textContent =
+"Un último detalle para cerrar diciembre.";
+
+surpriseContent.innerHTML = `
+<div class="final-gift">
+<h3>24 días, muchos recuerdos.</h3>
+<p>Quería que este diciembre tuviera algo distinto.</p>
+<p>Espero que cada sorpresa te haya dejado un recuerdo lindo.</p>
+<p>Gracias por compartir tantos momentos conmigo.</p>
+<p>Con cariño, Marti.</p>
+</div>
+`;
+}
+
 
 /* =========================================
 MOSTRAR CONTENIDO SEGÚN EL REGALO
@@ -862,8 +1005,32 @@ break;
 case "invitation":
 showInvitation();
 break;
+case "spa":
+showSpa();
+break;
+
+case "physical15":
+showPhysical15();
+break;
+
+case "video":
+showVideo();
+break;
+
+case "baking":
+showBaking();
+break;
+
+case "dinner":
+showDinner();
+break;
+
+case "final":
+showFinal();
+break;
 }
 }
+
 
 
 /* =========================================

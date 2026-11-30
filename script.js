@@ -748,51 +748,36 @@ note: "Y como no puede faltar: Oasis. Esta canción puede que no la conozcas tan
 ];
 
 function showPlaylist() {
-const wrapper = createElement("div", "wrapped-card");
+surpriseTitle.textContent = "La banda sonora de nosotros";
+surpriseText.textContent =
+"Cinco canciones que guardan un pedacito de nuestra historia.";
 
-wrapper.innerHTML = `
-<p class="wrapped-label">MARTI & TIAGO PRESENT</p>
-<h2>OUR SOUNDTRACK</h2>
-<p class="wrapped-subtitle">A little bit of us.</p>
-<div class="wrapped-decoration">✳</div>
-`;
-
-const list = createElement("div", "track-list");
-
-soundtrack.forEach((song, index) => {
-const track = createElement("div", "track");
-
-track.innerHTML = `
-<span class="track-number">
-${String(index + 1).padStart(2, "0")}
-</span>
+surpriseContent.innerHTML = `
+<div class="playlist">
+${soundtrack.map(song => `
+<div class="playlist-item">
 
 <div class="album-art">
-<img src="${song.cover}" alt= "Portada de ${song.title}>
+<img
+src="${song.cover}"
+alt="Portada del álbum ${song.album}"
+>
 </div>
 
-<div class="track-info">
+<div class="song-information">
 <h3>${song.title}</h3>
-<p>${song.artist}</p>
-<small>${song.album} · ${song.year}</small>
-<p class="track-note">${song.note}</p>
+<p class="song-artist">${song.artist}</p>
+<p class="song-album">${song.album} · ${song.year}</p>
+</div>
+
+<p class="song-note">${song.note}</p>
+
+</div>
+`).join("")}
 </div>
 `;
-
-list.appendChild(track);
-});
-
-wrapper.appendChild(list);
-
-const footer = createElement(
-"p",
-"wrapped-footer",
-"Not just songs. Little pieces of us."
-);
-
-wrapper.appendChild(footer);
-surpriseContent.appendChild(wrapper);
 }
+
 
 
 /* =========================================

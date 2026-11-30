@@ -1106,6 +1106,103 @@ margin-bottom: 0;
 }
 
 /* =========================================
+DÍA 14: ABRÍ CUANDO…
+========================================= */
+
+.envelopes-gift {
+max-width: 580px;
+margin: 0 auto;
+padding: 45px 30px;
+background: #eee5d7;
+border: 1px solid #c3b49d;
+box-shadow: 4px 8px 22px rgba(53, 68, 56, 0.08);
+}
+
+.envelopes-label {
+margin-bottom: 20px;
+color: #927e65;
+font-size: 10px;
+letter-spacing: 4px;
+}
+
+.envelopes-intro {
+margin-bottom: 30px;
+color: #665746;
+font-size: 15px;
+line-height: 1.9;
+}
+
+.envelopes-row {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 14px;
+}
+
+.envelope-mini {
+position: relative;
+min-height: 150px;
+padding: 14px;
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+gap: 4px;
+background: #f5f0e7;
+border: 1px solid #b5a58d;
+text-align: center;
+}
+
+.envelope-mini::before {
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 55%;
+background:
+linear-gradient(to bottom right,
+transparent calc(50% - 0.5px),
+#b5a58d calc(50% - 0.5px),
+#b5a58d calc(50% + 0.5px),
+transparent calc(50% + 0.5px)) left top / 50% 100% no-repeat,
+linear-gradient(to bottom left,
+transparent calc(50% - 0.5px),
+#b5a58d calc(50% - 0.5px),
+#b5a58d calc(50% + 0.5px),
+transparent calc(50% + 0.5px)) right top / 50% 100% no-repeat;
+}
+
+.envelope-mini::after {
+content: "✦";
+position: absolute;
+top: 55%;
+left: 50%;
+transform: translate(-50%, -50%);
+color: #6b3439;
+font-size: 16px;
+}
+
+.envelope-mini span {
+color: #927e65;
+font-size: 10px;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+
+.envelope-mini strong {
+color: #354438;
+font-size: 14px;
+font-weight: normal;
+line-height: 1.35;
+}
+
+.envelopes-note {
+margin-top: 30px;
+color: #8a7962;
+font-size: 13px;
+font-style: italic;
+}
+
+/* =========================================
 DÍA 16: VIDEO / RECUERDO EN MOVIMIENTO
 ========================================= */
 

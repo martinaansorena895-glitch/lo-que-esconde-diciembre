@@ -2,7 +2,7 @@
 CONFIGURACIÓN
 ========================================= */
 
-const PREVIEW_MODE = true;
+const PREVIEW_MODE = false;
 
 
 /* =========================================
@@ -32,7 +32,7 @@ const surprises = [
 {
 title: "La bienvenida",
 type: "letter",
-text: "Hola mi Amor, bienvenido a diciembre. Durante los próximos 24 días vas a encontrar algunas sorpresas preparadas especialmente para vos."
+text: "Hola mi amor, bienvenido a diciembre. Durante los próximos 24 días vas a encontrar algunas sorpresas preparadas especialmente para vos."
 },
 {
 title: "Una canción que me recuerda a vos",
@@ -186,7 +186,7 @@ un poquito cada día.
 </p>
 
 <p>
-Hay algunas sorpresas que espero que te gusten.
+Hay regalos que espero que te gusten y hay algunas cosas para divertirse...
 </p>
 
 <p>

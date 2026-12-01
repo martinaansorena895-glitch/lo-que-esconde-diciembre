@@ -170,6 +170,79 @@ button.addEventListener("click", action);
 return button;
 }
 
+/* =========================================
+DÍAS BLOQUEADOS: MOVIMIENTO Y MENSAJE
+========================================= */
+
+(function () {
+const lockedSelector = [
+".day.locked",
+".calendar-day.locked",
+".day-card.locked",
+'[data-locked="true"]'
+].join(", ");
+
+let toastTimeout;
+
+function showLockedMessage(day) {
+// Evitar que se repita la animación mientras está activa
+if (day.classList.contains("locked-shake")) return;
+
+day.classList.remove("locked-shake");
+
+// Reiniciar la animación
+void day.offsetWidth;
+
+day.classList.add("locked-shake");
+
+setTimeout(() => {
+day.classList.remove("locked-shake");
+}, 500);
+
+// Crear el mensaje si todavía no existe
+let toast = document.getElementById("lockedMessage");
+
+if (!toast) {
+toast = document.createElement("div");
+toast.id = "lockedMessage";
+toast.className = "locked-message";
+toast.textContent =
+"¡Ups! Esta sorpresa se abre cuando llegue su día.";
+
+document.body.appendChild(toast);
+}
+
+toast.classList.add("show");
+
+clearTimeout(toastTimeout);
+
+toastTimeout = setTimeout(() => {
+toast.classList.remove("show");
+}, 2400);
+}
+
+// Computadora: al pasar el mouse por un día bloqueado
+document.addEventListener("pointerover", (event) => {
+const day = event.target.closest(lockedSelector);
+
+if (!day) return;
+if (day.contains(event.relatedTarget)) return;
+
+showLockedMessage(day);
+});
+
+// Celular y computadora: al tocar o hacer clic
+document.addEventListener("click", (event) => {
+const day = event.target.closest(lockedSelector);
+
+if (!day) return;
+
+event.preventDefault();
+event.stopPropagation();
+
+showLockedMessage(day);
+}, true);
+})();
 
 /* =========================================
 DÍA 1: CARTA

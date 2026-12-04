@@ -114,15 +114,31 @@ title: "Un plan para mañana",
 type: "baking",
 text: "Tenemos una misión pendiente: preparar algo rico juntos."
 },
-null,
-null,
-null,
+{
+title: "Un desayuno para vos",
+type: "breakfast",
+text: "[Escribir acá una frase de presentación]"
+},
+{
+title: "Una noche especial",
+type: "sodre",
+text: "Vale por una salida al Sodre o al Teatro Solís."
+},
+{
+title: "Diez cosas que todavía nos quedan por vivir",
+type: "plans2027",
+text: "[Escribir acá una frase de presentación]"
+},
 {
 title: "Una cena para nosotros",
 type: "dinner",
 text: "Esta noche está organizada para nosotros dos. Yo me encargo de preparar todo."
 },
-null,
+{
+title: "Vale por una tregua",
+type: "truce",
+text: "Si alguna vez me enojo contigo porque hiciste algo mal o te boludeaste, podés usar este vale."
+},
 null,
 {
 title: "La última sorpresa",
@@ -602,9 +618,7 @@ surpriseContent.appendChild(voucher);
 }
 
 
-/* =========================================
-DÍAS 5 Y 10: REGALOS FÍSICOS
-========================================= */
+/* DÍAS 5: REGALO FÍSICO */
 
 function showPhysical(day) {
 const card = createElement("div", "physical-card");
@@ -1027,9 +1041,7 @@ surpriseContent.innerHTML = `
 `;
 }
 
-/* =========================================
-DÍA 16:video
-========================================= */
+/*DÍA 16:video*/
 function showVideo() {
 surpriseTitle.textContent = "Un recuerdo en movimiento";
 surpriseText.textContent =
@@ -1049,9 +1061,7 @@ Guardar este recuerdo
 `;
 }
 
-/* =========================================
-DÍA 17:Medialunas
-========================================= */
+/* DÍA 17:Medialunas*/
 function showBaking() {
 surpriseTitle.textContent = "Un plan para mañana";
 surpriseText.textContent =
@@ -1066,6 +1076,130 @@ surpriseContent.innerHTML = `
 </div>
 `;
 }
+
+/* DÍA 18: DESAYUNO */
+function showBreakfast() {
+surpriseContent.innerHTML = `
+<div class="breakfast-menu">
+<p class="breakfast-label">BREAKFAST, JUST FOR YOU</p>
+<h2>Menú del día</h2>
+
+<div class="breakfast-items">
+<div class="breakfast-item">
+<strong>[Ítem 1]</strong>
+<span>[Detalle personal, opcional]</span>
+</div>
+<div class="breakfast-item">
+<strong>[Ítem 2]</strong>
+<span>[Detalle personal, opcional]</span>
+</div>
+<div class="breakfast-item">
+<strong>[Ítem 3]</strong>
+<span>[Detalle personal, opcional]</span>
+</div>
+<div class="breakfast-item">
+<strong>[Ítem 4]</strong>
+<span>[Detalle personal, opcional]</span>
+</div>
+</div>
+
+<p class="breakfast-footer">[Escribir acá una frase final tuya]</p>
+</div>
+`;
+}
+
+
+/* DÍA 19: UNA NOCHE ESPECIAL */
+function showSodre() {
+const voucher = createElement("div", "voucher-card voucher-theatre");
+
+voucher.innerHTML = `
+<p class="voucher-label">A NIGHT OUT, JUST FOR US</p>
+<div class="voucher-symbol">✦</div>
+<h2>VALE POR</h2>
+<h3>Una salida al Sodre o al Teatro Solís</h3>
+<p>Vos elegís qué espectáculo queremos ver y yo invito.</p>
+<p>La entrada y la salida quedan a tu cargo. Es un plan para compartir juntos.</p>
+<div class="voucher-footer">VÁLIDO PARA DOS · MARTI & TIAGO</div>
+`;
+
+surpriseContent.appendChild(voucher);
+}
+
+/* DÍA 20: DIEZ COSAS PARA 2027 */
+
+// Completar los diez planes. "note" es una línea chica opcional.
+const plans2027 = [
+{ title: "[Plan 1]", note: "" },
+{ title: "[Plan 2]", note: "" },
+{ title: "[Plan 3]", note: "" },
+{ title: "[Plan 4]", note: "" },
+{ title: "[Plan 5]", note: "" },
+{ title: "[Plan 6]", note: "" },
+{ title: "[Plan 7]", note: "" },
+{ title: "[Plan 8]", note: "" },
+{ title: "[Plan 9]", note: "" },
+{ title: "[Plan 10]", note: "" }
+];
+
+function showPlans2027() {
+const storageKey = "lista-2027-cumplidos";
+let done = [];
+
+try {
+done = JSON.parse(localStorage.getItem(storageKey)) || [];
+} catch (error) {
+done = [];
+}
+
+const card = createElement("div", "plans-card");
+
+card.innerHTML = `
+<p class="plans-label">2027 · A LIST FOR TWO</p>
+<p class="plans-hint">Tocá cada plan cuando lo cumplamos.</p>
+`;
+
+const list = createElement("div", "plans-list");
+
+plans2027.forEach((plan, index) => {
+const item = createElement("button", "plans-item");
+item.type = "button";
+
+item.innerHTML = `
+<span class="plans-number">${String(index + 1).padStart(2, "0")}</span>
+<span class="plans-text">
+<strong>${plan.title}</strong>
+${plan.note ? `<em>${plan.note}</em>` : ""}
+</span>
+<span class="plans-check" aria-hidden="true"></span>
+`;
+
+if (done.includes(index)) {
+item.classList.add("is-done");
+}
+
+item.addEventListener("click", () => {
+item.classList.toggle("is-done");
+
+const nowDone = Array.from(list.querySelectorAll(".plans-item"))
+.map((element, i) => element.classList.contains("is-done") ? i : null)
+.filter(i => i !== null);
+
+try {
+localStorage.setItem(storageKey, JSON.stringify(nowDone));
+} catch (error) {
+// si el navegador no deja guardar, la lista sigue funcionando
+}
+});
+
+list.appendChild(item);
+});
+
+card.appendChild(list);
+surpriseContent.appendChild(card);
+}
+
+
 
 /* =========================================
 DÍA 21:cena
@@ -1084,7 +1218,24 @@ surpriseContent.innerHTML = `
 </div>
 `;
 }
+/* =========================================
+DÍA 22: VALE POR UNA TREGUA
+========================================= */
+function showTruce() {
+const voucher = createElement("div", "voucher-card voucher-truce");
 
+voucher.innerHTML = `
+<p class="voucher-label">A TRUCE BETWEEN US</p>
+<div class="voucher-symbol">✳</div>
+<h2>VALE POR</h2>
+<h3>Una tregua</h3>
+<p>A cambio, prometo dejar de estar enojada, darte un abrazo y un beso y que hagamos las paces.</p>
+<small>Válido para una (1) reconciliación o las que sean necesarias (si de verdad es una boludez).</small>
+<div class="voucher-footer">MARTI & TIAGO</div>
+`;
+
+surpriseContent.appendChild(voucher);
+}
 /* =========================================
 DÍA 24:final
 ========================================= */
@@ -1180,8 +1331,24 @@ case "baking":
 showBaking();
 break;
 
+case "breakfast":
+showBreakfast();
+break;
+
 case "dinner":
 showDinner();
+break;
+
+case "sodre":
+showSodre();
+break;
+
+case "plans2027":
+showPlans2027();
+break;
+    
+case "truce":
+showTruce();
 break;
 
 case "final":

@@ -1873,6 +1873,16 @@ font-size: 30px;
 }
 }
 
+/* DÍA 20 */
+
+.plans-card {
+padding: 32px 16px;
+}
+
+.plans-item {
+grid-template-columns: 32px minmax(0, 1fr) 24px;
+gap: 10px;
+}
 
 /* =========================================
 DÍAS BLOQUEADOS: ANIMACIÓN

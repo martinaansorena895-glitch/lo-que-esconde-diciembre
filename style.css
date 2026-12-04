@@ -1496,6 +1496,119 @@ margin-top: 25px;
 color: #94734e;
 font-size: 23px;
 }
+/* =========================================
+DÍA 20: DIEZ COSAS PARA 2027
+========================================= */
+
+.plans-card {
+max-width: 560px;
+margin: 0 auto;
+padding: 45px 30px;
+background: #f5f0e7;
+border: 1px solid #b5a58d;
+box-shadow: 4px 8px 22px rgba(53, 68, 56, 0.08);
+text-align: left;
+}
+
+.plans-label {
+margin-bottom: 12px;
+color: #927e65;
+font-size: 10px;
+letter-spacing: 4px;
+text-align: center;
+}
+
+.plans-hint {
+margin-bottom: 25px;
+color: #8a7962;
+font-size: 13px;
+font-style: italic;
+text-align: center;
+}
+
+.plans-list {
+display: flex;
+flex-direction: column;
+}
+
+.plans-item {
+display: grid;
+grid-template-columns: 38px minmax(0, 1fr) 24px;
+align-items: center;
+gap: 12px;
+width: 100%;
+padding: 16px 4px;
+border: 0;
+border-top: 1px solid #d9cebd;
+background: transparent;
+color: #354438;
+text-align: left;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+
+.plans-item:last-child {
+border-bottom: 1px solid #d9cebd;
+}
+
+.plans-item:hover {
+background: #eee5d7;
+}
+
+.plans-number {
+color: #6b3439;
+font-size: 15px;
+letter-spacing: 1px;
+}
+
+.plans-text strong {
+display: block;
+font-size: 17px;
+font-weight: normal;
+line-height: 1.35;
+}
+
+.plans-text em {
+display: block;
+margin-top: 3px;
+color: #8a7962;
+font-size: 13px;
+line-height: 1.5;
+}
+
+.plans-check {
+position: relative;
+width: 22px;
+height: 22px;
+border: 1px solid #94734e;
+}
+
+.plans-item.is-done .plans-check::after {
+content: "✓";
+position: absolute;
+inset: 0;
+display: flex;
+align-items: center;
+justify-content: center;
+color: #6b3439;
+font-size: 16px;
+}
+
+.plans-item.is-done .plans-text strong {
+color: #8a7962;
+text-decoration: line-through;
+}
+
+/* DÍA 20 */
+
+.plans-card {
+padding: 32px 16px;
+}
+
+.plans-item {
+grid-template-columns: 32px minmax(0, 1fr) 24px;
+gap: 10px;
+}
 
 /* =========================================
 ANIMACIONES

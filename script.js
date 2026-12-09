@@ -110,9 +110,9 @@ type: "video",
 text: "Hay momentos que me gustaría poder guardar para siempre. Este es uno de ellos."
 },
 {
-title: "Un plan para mañana",
-type: "baking",
-text: "Tenemos una misión pendiente: preparar algo rico juntos."
+title: "Cápsula del tiempo",
+type: "capsule",
+text: "A little time for us."
 },
 {
 title: "Un desayuno para vos",
@@ -1063,18 +1063,101 @@ Guardar este recuerdo
 `;
 }
 
-/* DÍA 17:Medialunas*/
-function showBaking() {
-surpriseTitle.textContent = "Un plan para mañana";
-surpriseText.textContent =
-"Tenemos algo rico que preparar.";
+/* =========================================
+DÍA 17: CÁPSULA DEL TIEMPO
+========================================= */
 
+const capsuleSections = [
+{
+eyebrow: "1 · Mirar hacia atrás",
+title: "Nuestro pasado",
+questions: [
+"¿Qué momento de este último año te gustaría poder volver a vivir?",
+"¿Qué recuerdo nuestro te hace sonreír cada vez que lo pensás?",
+"¿Qué fue algo que no esperabas de nuestra relación?",
+"¿Qué descubriste de mí que no sabías al principio?"
+]
+},
+{
+eyebrow: "2 · Mirarnos hoy",
+title: "Nuestro presente",
+questions: [
+"¿Qué es lo que más disfrutás de nosotros actualmente?",
+"¿Qué pequeña costumbre nuestra te gustaría que nunca perdiéramos?",
+"¿En qué sentís que cambiamos desde que nos conocimos?",
+"¿Hay algo que te gustaría que hiciéramos más seguido?"
+]
+},
+{
+eyebrow: "3 · Pensar hacia adelante",
+title: "Nuestro futuro",
+questions: [
+"¿Qué experiencia te gustaría que viviéramos juntos?",
+"¿Qué lugar te gustaría conocer conmigo?",
+"¿Cómo imaginás que vamos a estar dentro de un año?",
+"¿Qué te gustaría que nunca cambiara entre nosotros?"
+]
+}
+];
+
+function showCapsule() {
 surpriseContent.innerHTML = `
-<div class="baking-gift">
-<h3>Nuestra próxima misión</h3>
-<p>Preparar medialunas juntos.</p>
-<p>Después las disfrutamos y compartimos el resultado.</p>
-<p>La cocina nos espera.</p>
+<div class="capsule-gift">
+
+<p class="capsule-lead">
+La idea de hoy es tomarnos un momento para nosotros.
+Prepará un mate, un café o lo que más te guste.
+Busquemos un lugar tranquilo y dediquemos un rato
+a conversar, recordar y pensar.
+</p>
+
+<p class="capsule-lead">
+No es un juego para responder rápido ni hay respuestas correctas.
+Son preguntas para reflexionar, conocernos un poquito más
+y recordar lo que estamos construyendo juntos.
+</p>
+
+${capsuleSections.map(section => `
+<div class="capsule-section">
+<p class="capsule-eyebrow">${section.eyebrow}</p>
+<h3>${section.title}</h3>
+<ul class="capsule-list">
+${section.questions.map(question => `<li>${question}</li>`).join("")}
+</ul>
+</div>
+`).join("")}
+
+<div class="capsule-section">
+<p class="capsule-eyebrow">4 · Guardar para después</p>
+<h3>Nuestro futuro yo</h3>
+<p>
+Para terminar, cada uno va a escribir una carta dirigida
+a nuestras versiones de diciembre de 2027.
+</p>
+<p>Algunas ideas para incluir:</p>
+<ul class="capsule-list">
+<li>Qué sentís por el otro hoy.</li>
+<li>Qué esperás para el próximo año.</li>
+<li>Qué deseás que sigamos compartiendo.</li>
+<li>Un mensaje que quieras que tu yo del futuro recuerde.</li>
+</ul>
+</div>
+
+<div class="capsule-box">
+<p class="capsule-label">NUESTRA CÁPSULA</p>
+<p>
+Vamos a guardar las dos cartas, nuestras respuestas,
+algunas predicciones y una foto de este día en una caja.
+</p>
+<p>
+La vamos a cerrar y dejar guardada hasta diciembre de 2027.
+</p>
+<p class="capsule-closing">
+Una pequeña parte de nosotros, en este momento de nuestras vidas,
+para volver a descubrirla dentro de un año.
+</p>
+</div>
+
 </div>
 `;
 }
@@ -1329,8 +1412,8 @@ case "video":
 showVideo();
 break;
 
-case "baking":
-showBaking();
+case "capsule":
+showCapsule();
 break;
 
 case "breakfast":

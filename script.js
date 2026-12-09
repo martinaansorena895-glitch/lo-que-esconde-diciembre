@@ -750,22 +750,26 @@ hacer un plan que nunca hacemos.
 surpriseContent.appendChild(card);
 }
 
+
+/* =========================================
+DÍA 9: MUSEO DE NOSOTROS 
+========================================= */
 // Piezas del mural. "pos" es el lugar en la pared (no se cambia).
 // type: photo, note, ticket, clip o sticker
 // fix: wine, green, cream (pines) o tape (cinta). Sin fix = sin pin.
 // rot = inclinación en grados. dx/dy = pequeño desplazamiento en px.
 const muralPieces = [
-{ type: "photo", pos: "a", src: "imagenes/PONER-AQUI-FOTO-1.jpg", caption: "", fix: "wine", rot: -2 },
-{ type: "note", pos: "b", text: "[Escribir acá una frase o un recuerdo breve]", tone: "cream", fix: "green", rot: 2.5 },
+{ type: "note", pos: "b", text: "[Las tardes trabajando y escuchando musica juntos en tu cuarto]", tone: "cream", fix: "green", rot: 2.5 },
 { type: "sticker", pos: "c", text: "✦", rot: 8, dx: -6, dy: 10 },
-{ type: "photo", pos: "d", src: "imagenes/PONER-AQUI-FOTO-2.jpg", caption: "", fix: "cream", rot: 3 },
-{ type: "ticket", pos: "e", label: "[ETIQUETA]", text: "[texto corto]", fix: "tape", rot: -3 },
-{ type: "photo", pos: "g", src: "imagenes/PONER-AQUI-FOTO-3.jpg", caption: "", fix: "green", rot: -3 },
-{ type: "photo", pos: "h", src: "imagenes/PONER-AQUI-FOTO-4.jpg", caption: "", fix: "wine", rot: 2 },
-{ type: "note", pos: "i", text: "[Escribir acá una frase o un recuerdo breve]", tone: "beige", fix: "wine", rot: -1.5 },
-{ type: "photo", pos: "j", src: "imagenes/PONER-AQUI-FOTO-5.jpg", caption: "", fix: "cream", rot: 2 },
-{ type: "clip", pos: "k", text: "[recorte corto]", fix: "tape", rot: -2.5 },
-{ type: "note", pos: "l", text: "[Escribir acá una frase o un recuerdo breve]", tone: "wine", fix: "cream", rot: 1.5 },
+{ type: "note", pos: "l", text: "[Tus cafés y los mates que tomamos juntos]", tone: "wine", fix: "cream", rot: 1.5 },
+{ type: "note", pos: "i", text: "[Mi lugar favorito va a ser siempre donde estes tu]", tone: "beige", fix: "wine", rot: -1.5 },
+{ type: "clip", pos: "k", text: "[TE AMO]", fix: "tape", rot: -2.5 },
+{ type: "note", pos: "l", text: "[Nuestras charlas después de alguna discusción, que aunque no parezca me gustan mucho]", tone: "wine", fix: "cream", rot: 1.5 },
+{ type: "photo", pos: "a", src: "imagenes/nosotros.jpg", caption: "", fix: "wine", rot: -2 },
+{ type: "photo", pos: "d", src: "imagenes/candlelights.jpg", caption: "", fix: "cream", rot: 3 },
+{ type: "photo", pos: "g", src: "imagenes/ciudad-vieja.jpg", caption: "", fix: "green", rot: -3 },
+{ type: "photo", pos: "h", src: "imagenes/vinilo.jpg", caption: "", fix: "wine", rot: 2 },
+{ type: "photo", pos: "j", src: "imagenes/franui.jpg", caption: "", fix: "cream", rot: 2 },
 { type: "sticker", pos: "m", text: "✳", rot: -10, dx: 6, dy: -6 }
 ];
 

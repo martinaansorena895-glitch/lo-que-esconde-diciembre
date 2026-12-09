@@ -759,11 +759,11 @@ DÍA 9: MUSEO DE NOSOTROS
 // fix: wine, green, cream (pines) o tape (cinta). Sin fix = sin pin.
 // rot = inclinación en grados. dx/dy = pequeño desplazamiento en px.
 const muralPieces = [
-{ type: "note", pos: "b", text: "[Las tardes trabajando y escuchando musica juntos en tu cuarto]", tone: "cream", fix: "green", rot: 2.5 },
+{ type: "note", pos: "b", text: "[Mi lugar favorito va a ser siempre donde estes tu]", tone: "cream", fix: "green", rot: 2.5 },
 { type: "sticker", pos: "c", text: "✦", rot: 8, dx: -6, dy: 10 },
 { type: "note", pos: "l", text: "[Tus cafés y los mates que tomamos juntos]", tone: "wine", fix: "cream", rot: 1.5 },
-{ type: "note", pos: "i", text: "[Mi lugar favorito va a ser siempre donde estes tu]", tone: "beige", fix: "wine", rot: -1.5 },
-{ type: "clip", pos: "k", text: "[Nuestras charlas después de alguna discusción, que aunque no parezca me gustan mucho]", fix: "tape", rot: -2.5 },
+{ type: "note", pos: "i", text: "[Las tardes trabajando y escuchando musica juntos en tu cuarto]", tone: "beige", fix: "wine", rot: -1.5 },
+{ type: "note", pos: "k", text: "[Nuestras charlas después de alguna discusción, que aunque no parezca me gustan mucho]", fix: "tape", rot: -2.5 },
 { type: "note", pos: "l", text: "[TE AMO]", tone: "wine", fix: "cream", rot: 1.5 },
 { type: "photo", pos: "a", src: "imagenes/nosotros.jpg", caption: "", fix: "wine", rot: -2 },
 { type: "photo", pos: "d", src: "imagenes/candlelights.jpg", caption: "", fix: "cream", rot: 3 },

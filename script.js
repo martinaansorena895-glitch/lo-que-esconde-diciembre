@@ -759,16 +759,15 @@ DÍA 9: MUSEO DE NOSOTROS
 // fix: wine, green, cream (pines) o tape (cinta). Sin fix = sin pin.
 // rot = inclinación en grados. dx/dy = pequeño desplazamiento en px.
 const muralPieces = [
+{ type: "photo", pos: "a", src: "imagenes/nosotros.jpg", caption: "", fix: "wine", rot: -2 },
 { type: "note", pos: "b", text: "[Mi lugar favorito va a ser siempre donde estes tu]", tone: "cream", fix: "green", rot: 2.5 },
 { type: "sticker", pos: "c", text: "✦", rot: 8, dx: -6, dy: 10 },
-{ type: "note", pos: "l", text: "[Tus cafés y los mates que tomamos juntos]", tone: "wine", fix: "cream", rot: 1.5 },
-{ type: "note", pos: "k", text: "[Las tardes trabajando y escuchando musica juntos en tu cuarto]", tone: "beige", fix: "wine", rot: -1.5 },
-{ type: "note", pos: "i", text: "[Nuestras charlas después de alguna discusción, que aunque no parezca me gustan mucho]", fix: "tape", rot: -2.5 },
-{ type: "note", pos: "l", text: "[TE AMO]", tone: "wine", fix: "cream", rot: 1.5 },
-{ type: "photo", pos: "a", src: "imagenes/nosotros.jpg", caption: "", fix: "wine", rot: -2 },
 { type: "photo", pos: "d", src: "imagenes/candlelights.jpg", caption: "", fix: "cream", rot: 3 },
 { type: "photo", pos: "g", src: "imagenes/vinilo.jpg", caption: "", fix: "wine", rot: 2 },
+{ type: "note", pos: "i", text: "[Nuestras charlas después de alguna discusción, que aunque no parezca me gustan mucho]", fix: "tape", rot: -2.5 },
 { type: "photo", pos: "j", src: "imagenes/franui.jpg", caption: "", fix: "cream", rot: 2 },
+{ type: "note", pos: "k", text: "[Las tardes trabajando y escuchando musica juntos en tu cuarto]", tone: "beige", fix: "wine", rot: -1.5 },
+{ type: "note", pos: "l", text: "[Tus cafés y los mates que tomamos juntos]", tone: "wine", fix: "cream", rot: 1.5 },
 { type: "sticker", pos: "m", text: "✳", rot: -10, dx: 6, dy: -6 }
 ];
 

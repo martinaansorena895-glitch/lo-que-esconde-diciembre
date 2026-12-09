@@ -1412,42 +1412,109 @@ text-underline-offset: 4px;
 }
 
 /* =========================================
-DÍA 17: MEDIALUNAS
+DÍA 17: CÁPSULA DEL TIEMPO
 ========================================= */
 
-.baking-gift {
-position: relative;
-max-width: 560px;
+.capsule-gift {
+max-width: 620px;
 margin: 0 auto;
-padding: 45px 35px;
-background: #eee5d7;
+padding: 45px 32px;
+background: #f5f0e7;
 border: 1px solid #b5a58d;
 box-shadow: 4px 8px 22px rgba(53, 68, 56, 0.08);
 }
 
-.baking-gift::before {
-content: "A LITTLE PLAN";
-display: block;
-margin-bottom: 22px;
-color: #927e65;
-font-size: 10px;
-letter-spacing: 4px;
-}
-
-.baking-gift h2 {
-margin-bottom: 20px;
-color: #354438;
-font-size: 32px;
-font-weight: normal;
-}
-
-.baking-gift p {
-margin-bottom: 15px;
+.capsule-lead {
 color: #665746;
 font-size: 15px;
 line-height: 1.9;
 }
 
+.capsule-lead + .capsule-lead {
+margin-top: 14px;
+}
+
+.capsule-section {
+margin-top: 38px;
+padding-top: 30px;
+border-top: 1px solid #d9cebd;
+}
+
+.capsule-section .capsule-eyebrow {
+margin-bottom: 8px;
+color: #6b3439;
+font-size: 10px;
+letter-spacing: 3px;
+text-transform: uppercase;
+}
+
+.capsule-section h3 {
+margin-bottom: 18px;
+color: #354438;
+font-size: 26px;
+font-weight: normal;
+}
+
+.capsule-section > p {
+margin-bottom: 12px;
+color: #665746;
+font-size: 15px;
+line-height: 1.9;
+}
+
+.capsule-list {
+list-style: none;
+text-align: left;
+}
+
+.capsule-list li {
+position: relative;
+padding: 12px 0 12px 22px;
+border-top: 1px solid #e6dccb;
+color: #354438;
+font-size: 15px;
+line-height: 1.7;
+}
+
+.capsule-list li:last-child {
+border-bottom: 1px solid #e6dccb;
+}
+
+.capsule-list li::before {
+content: "✦";
+position: absolute;
+left: 0;
+top: 15px;
+color: #94734e;
+font-size: 11px;
+}
+
+.capsule-box {
+margin-top: 40px;
+padding: 34px 26px;
+background: #354438;
+outline: 1px solid rgba(217, 206, 189, 0.45);
+outline-offset: -8px;
+color: #f5f0e7;
+}
+
+.capsule-box p {
+margin-top: 12px;
+font-size: 15px;
+line-height: 1.9;
+}
+
+.capsule-box .capsule-label {
+margin-top: 0;
+color: #d9cebd;
+font-size: 10px;
+letter-spacing: 4px;
+}
+
+.capsule-box .capsule-closing {
+color: #d9cebd;
+font-style: italic;
+}
 /* =========================================
 DÍA 21: CENA PARA NOSOTROS
 ========================================= */
@@ -1856,11 +1923,17 @@ max-height: 55vh;
 padding: 32px 22px;
 }
 
-.baking-gift h2 {
-font-size: 27px;
+.capsule-gift {
+padding: 32px 20px;
 }
 
-/* DÍA 21 */
+.capsule-section h3 {
+font-size: 23px;
+}
+
+.capsule-box {
+padding: 28px 20px;
+}
 
 .dinner-gift {
 padding: 35px 22px;
@@ -1870,8 +1943,6 @@ padding: 35px 22px;
 font-size: 30px;
 }
 }
-
-/* DÍA 20 */
 
 .plans-card {
 padding: 32px 16px;

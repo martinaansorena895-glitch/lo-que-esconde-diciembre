@@ -767,7 +767,6 @@ const muralPieces = [
 { type: "note", pos: "l", text: "[TE AMO]", tone: "wine", fix: "cream", rot: 1.5 },
 { type: "photo", pos: "a", src: "imagenes/nosotros.jpg", caption: "", fix: "wine", rot: -2 },
 { type: "photo", pos: "d", src: "imagenes/candlelights.jpg", caption: "", fix: "cream", rot: 3 },
-{ type: "photo", pos: "h", src: "imagenes/ciudad-vieja.jpg", caption: "", fix: "green", rot: -3 },
 { type: "photo", pos: "g", src: "imagenes/vinilo.jpg", caption: "", fix: "wine", rot: 2 },
 { type: "photo", pos: "j", src: "imagenes/franui.jpg", caption: "", fix: "cream", rot: 2 },
 { type: "sticker", pos: "m", text: "✳", rot: -10, dx: 6, dy: -6 }

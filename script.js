@@ -1,3 +1,51 @@
+/* =========================================================
+MAPA DEL ARCHIVO · script.js
+Buscá con Ctrl+F el texto que aparece entre «comillas».
+
+QUÉ BUSCAR SEGÚN LO QUE QUIERAS CAMBIAR
+- Título o frase de presentación de un día → «const surprises»
+  (van en orden: la 1.ª entrada es el día 1, la 2.ª el día 2, etc.;
+  el día 23 es null)
+- Contenido de un día → la función de ese día (tabla de abajo)
+- Cómo se ve un día → style.css, buscá el mismo número de día
+- Cuándo se abre cada día → «CREAR LOS 24 DÍAS» y «PREVIEW_MODE»
+
+DÍA · TIPO (en surprises) · FUNCIÓN · CLASE PRINCIPAL EN CSS
+ 1 · letter      · showLetter       · .letter-page / .letter-content
+ 2 · song        · showSong         · .song-card
+ 3 · quiz        · showQuiz         · .quiz-*
+ 4 · voucher     · showVoucher      · .voucher-card
+ 5 · physical    · showPhysical     · .physical-card
+ 6 · reveal      · showReveal       · .reveal-list (sin estilos)
+ 7 · adventure   · showAdventure    · .adventure-area
+ 8 · mission     · showMission      · .mission-card
+ 9 · gallery     · showGallery      · .mural-*  (fotos y textos: «muralPieces»)
+10 · outfit      · showOutfit       · .outfit-gift (sin estilos)
+11 · playlist    · showPlaylist     · .playlist-*  (canciones: «soundtrack»)
+12 · invitation  · showInvitation   · .invitation-card
+13 · spa         · showSpa          · .spa-gift
+14 · envelopes   · showEnvelopes    · .envelopes-gift
+15 · physical15  · showPhysical15   · .physical-card
+16 · video       · showVideo        · .video-gift
+17 · capsule     · showCapsule      · .capsule-*  (preguntas: «capsuleSections»)
+18 · breakfast   · showBreakfast    · .breakfast-*
+19 · sodre       · showSodre        · .voucher-card .voucher-theatre
+20 · plans2027   · showPlans2027    · .plans-*  (planes: «plans2027»)
+21 · dinner      · showDinner       · .dinner-gift
+22 · truce       · showTruce        · .voucher-card .voucher-truce
+23 · (sin definir)
+24 · final       · showFinal        · .final-gift (sin estilos)
+
+ORDEN DE LAS SECCIONES DEL ARCHIVO
+CONFIGURACIÓN (PREVIEW_MODE) → ELEMENTOS → REGALOS (surprises)
+→ ABRIR CALENDARIO → FUNCIONES PARA CREAR ELEMENTOS
+→ DÍAS BLOQUEADOS → DÍAS 1 a 22 y 24 (una función por día)
+→ MOSTRAR CONTENIDO SEGÚN EL REGALO (showGift)
+→ FECHA ACTUAL EN URUGUAY → ABRIR REGALO (openGift)
+→ CREAR LOS 24 DÍAS → VOLVER AL CALENDARIO
+========================================================= */
+
+
 /* =========================================
 CONFIGURACIÓN
 ========================================= */

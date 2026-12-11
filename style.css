@@ -1,3 +1,34 @@
+/* =========================================================
+MAPA DEL ARCHIVO · style.css
+Buscá con Ctrl+F el texto que aparece entre «comillas».
+
+ESTRUCTURA
+«BASE» · «PORTADA» · «CALENDARIO» · «COLLAGE DE LOS 24 DÍAS»
+«PANTALLAS DE REGALOS» · «CARTA - DÍA 1» · «BOTONES GENERALES»
+
+UN BLOQUE POR DÍA (buscá «DÍA » y el número)
+«DÍA 2: CANCIÓN» · «DÍA 3: QUIZ» · «DÍA 4: VALE DE CINE»
+«DÍAS 5, 10 Y 15: REGALOS FÍSICOS» · «DÍA 6: RECUERDOS»
+«DÍA 7: AVENTURA» · «DÍA 8: MISIÓN» · «DÍA 9: MUSEO DE NOSOTROS»
+«DÍA 11: BANDA SONORA» · «DÍA 12: MERIENDA» · «DÍA 13: HOY TE CUIDO YO»
+«DÍA 14: ABRÍ CUANDO…» · «DÍA 16: VIDEO» · «DÍA 17: CÁPSULA DEL TIEMPO»
+«DÍA 21: CENA PARA NOSOTROS» · «DÍA 20: DIEZ COSAS PARA 2027»
+(ojo: el 20 está después del 21)
+
+AL FINAL
+«ANIMACIONES» · «RESPONSIVE - CELULARES» (todo lo de pantallas
+de hasta 550px, por día; la playlist tiene además su propio @media 480px)
+«DÍAS BLOQUEADOS: ANIMACIÓN»
+
+DÍAS SIN BLOQUE PROPIO
+- Día 6, 10 y 24: no tienen estilos propios (se ven con el estilo base)
+- Día 15: usa .physical-card (el mismo del 5)
+- Días 19 y 22: usan .voucher-card (el mismo del 4)
+- Día 3: el CSS define .quiz-area y .quiz-answers, pero el JS genera
+  .quiz-question y .quiz-options
+========================================================= */
+
+
 /* =========================================
 LO QUE ESCONDE DICIEMBRE
 ESTILOS GENERALES

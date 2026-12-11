@@ -50,7 +50,7 @@ CONFIGURACIÓN (PREVIEW_MODE) → ELEMENTOS → REGALOS (surprises)
 CONFIGURACIÓN
 ========================================= */
 
-const PREVIEW_MODE = new URLSearchParams(window.location.search).has("preview");
+const PREVIEW_MODE = true;
 
 
 /* =========================================
@@ -195,6 +195,7 @@ text: "Llegamos al final de diciembre. Pero quería dejarte algo más antes de t
 }
 ];
 
+
 /* =========================================
 ABRIR CALENDARIO
 ========================================= */
@@ -233,6 +234,7 @@ const button = createElement("button", className, text);
 button.addEventListener("click", action);
 return button;
 }
+
 
 /* =========================================
 DÍAS BLOQUEADOS: MOVIMIENTO Y MENSAJE
@@ -307,6 +309,7 @@ event.stopPropagation();
 showLockedMessage(day);
 }, true);
 })();
+
 
 /* =========================================
 DÍA 1: CARTA
@@ -645,6 +648,8 @@ ${writtenAnswers.map(item => `
 
 showMultipleChoice();
 }
+
+
 /* =========================================
 DÍA 4: VALE PARA EL CINE
 ========================================= */
@@ -666,7 +671,9 @@ surpriseContent.appendChild(voucher);
 }
 
 
-/* DÍAS 5: REGALO FÍSICO */
+/* =========================================
+DÍA 5: REGALO FÍSICO
+========================================= */
 
 function showPhysical(day) {
 const card = createElement("div", "physical-card");
@@ -800,8 +807,9 @@ surpriseContent.appendChild(card);
 
 
 /* =========================================
-DÍA 9: MUSEO DE NOSOTROS 
+DÍA 9: MUSEO DE NOSOTROS
 ========================================= */
+
 // Piezas del mural. "pos" es el lugar en la pared (no se cambia).
 // type: photo, note, ticket, clip o sticker
 // fix: wine, green, cream (pines) o tape (cinta). Sin fix = sin pin.
@@ -880,6 +888,7 @@ const note = createElement(
 
 surpriseContent.append(wall, note);
 }
+
 
 /* =========================================
 DÍA 10: ALGO PARA ESTRENAR
@@ -1015,9 +1024,11 @@ CON AMOR, MARTI
 surpriseContent.appendChild(card);
 }
 
+
 /* =========================================
-DÍA 13: Spa
+DÍA 13: HOY TE CUIDO YO (SPA)
 ========================================= */
+
 function showSpa() {
 surpriseTitle.textContent = "Hoy te cuido yo";
 surpriseText.textContent =
@@ -1033,9 +1044,11 @@ surpriseContent.innerHTML = `
 `;
 }
 
+
 /* =========================================
 DÍA 14: ABRÍ CUANDO…
 ========================================= */
+
 function showEnvelopes() {
 surpriseContent.innerHTML = `
 <div class="envelopes-gift">
@@ -1075,8 +1088,9 @@ Los sobres no están acá: te los doy en persona.
 
 
 /* =========================================
-DÍA 15: regalo fisico
+DÍA 15: REGALO ESPECIAL
 ========================================= */
+
 function showPhysical15() {
 surpriseTitle.textContent = "Un regalo especial";
 surpriseText.textContent =
@@ -1091,7 +1105,11 @@ surpriseContent.innerHTML = `
 `;
 }
 
-/*DÍA 16:video*/
+
+/* =========================================
+DÍA 16: UN RECUERDO EN MOVIMIENTO (VIDEO)
+========================================= */
+
 function showVideo() {
 surpriseTitle.textContent = "Un recuerdo en movimiento";
 surpriseText.textContent =
@@ -1110,6 +1128,7 @@ Guardar este recuerdo
 </div>
 `;
 }
+
 
 /* =========================================
 DÍA 17: CÁPSULA DEL TIEMPO
@@ -1210,7 +1229,11 @@ para volver a descubrirla dentro de un año.
 `;
 }
 
-/* DÍA 18: DESAYUNO */
+
+/* =========================================
+DÍA 18: UN DESAYUNO PARA VOS
+========================================= */
+
 function showBreakfast() {
 surpriseContent.innerHTML = `
 <div class="breakfast-menu">
@@ -1242,7 +1265,10 @@ surpriseContent.innerHTML = `
 }
 
 
-/* DÍA 19: UNA NOCHE ESPECIAL */
+/* =========================================
+DÍA 19: UNA NOCHE ESPECIAL
+========================================= */
+
 function showSodre() {
 const voucher = createElement("div", "voucher-card voucher-theatre");
 
@@ -1259,7 +1285,10 @@ voucher.innerHTML = `
 surpriseContent.appendChild(voucher);
 }
 
-/* DÍA 20: DIEZ COSAS PARA 2027 */
+
+/* =========================================
+DÍA 20: DIEZ COSAS PARA 2027
+========================================= */
 
 // Completar los diez planes. "note" es una línea chica opcional.
 const plans2027 = [
@@ -1333,10 +1362,10 @@ surpriseContent.appendChild(card);
 }
 
 
-
 /* =========================================
-DÍA 21:cena
+DÍA 21: UNA CENA PARA NOSOTROS
 ========================================= */
+
 function showDinner() {
 surpriseTitle.textContent = "Una cena para nosotros";
 surpriseText.textContent =
@@ -1351,9 +1380,12 @@ surpriseContent.innerHTML = `
 </div>
 `;
 }
+
+
 /* =========================================
 DÍA 22: VALE POR UNA TREGUA
 ========================================= */
+
 function showTruce() {
 const voucher = createElement("div", "voucher-card voucher-truce");
 
@@ -1369,9 +1401,12 @@ voucher.innerHTML = `
 
 surpriseContent.appendChild(voucher);
 }
+
+
 /* =========================================
-DÍA 24:final
+DÍA 24: LA ÚLTIMA SORPRESA
 ========================================= */
+
 function showFinal() {
 surpriseTitle.textContent = "La última sorpresa";
 surpriseText.textContent =
@@ -1444,6 +1479,7 @@ break;
 case "invitation":
 showInvitation();
 break;
+
 case "spa":
 showSpa();
 break;
@@ -1468,10 +1504,6 @@ case "breakfast":
 showBreakfast();
 break;
 
-case "dinner":
-showDinner();
-break;
-
 case "sodre":
 showSodre();
 break;
@@ -1479,7 +1511,11 @@ break;
 case "plans2027":
 showPlans2027();
 break;
-    
+
+case "dinner":
+showDinner();
+break;
+
 case "truce":
 showTruce();
 break;
@@ -1489,7 +1525,6 @@ showFinal();
 break;
 }
 }
-
 
 
 /* =========================================

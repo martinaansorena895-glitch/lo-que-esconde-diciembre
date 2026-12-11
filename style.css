@@ -12,8 +12,7 @@ UN BLOQUE POR DÍA (buscá «DÍA » y el número)
 «DÍA 7: AVENTURA» · «DÍA 8: MISIÓN» · «DÍA 9: MUSEO DE NOSOTROS»
 «DÍA 11: BANDA SONORA» · «DÍA 12: MERIENDA» · «DÍA 13: HOY TE CUIDO YO»
 «DÍA 14: ABRÍ CUANDO…» · «DÍA 16: VIDEO» · «DÍA 17: CÁPSULA DEL TIEMPO»
-«DÍA 21: CENA PARA NOSOTROS» · «DÍA 20: DIEZ COSAS PARA 2027»
-(ojo: el 20 está después del 21)
+«DÍA 20: DIEZ COSAS PARA 2027» · «DÍA 21: CENA PARA NOSOTROS»
 
 AL FINAL
 «ANIMACIONES» · «RESPONSIVE - CELULARES» (todo lo de pantallas
@@ -21,9 +20,10 @@ de hasta 550px, por día; la playlist tiene además su propio @media 480px)
 «DÍAS BLOQUEADOS: ANIMACIÓN»
 
 DÍAS SIN BLOQUE PROPIO
-- Día 6, 10 y 24: no tienen estilos propios (se ven con el estilo base)
+- Días 6, 10 y 24: no tienen estilos propios (se ven con el estilo base)
 - Día 15: usa .physical-card (el mismo del 5)
 - Días 19 y 22: usan .voucher-card (el mismo del 4)
+- Día 18: todavía no tiene estilos (.breakfast-*)
 - Día 3: el CSS define .quiz-area y .quiz-answers, pero el JS genera
   .quiz-question y .quiz-options
 ========================================================= */
@@ -1121,6 +1121,7 @@ line-height: 1;
 margin-top: 25px;
 font-style: italic;
 }
+
 /* =========================================
 DÍA 11: BANDA SONORA
 ========================================= */
@@ -1546,52 +1547,7 @@ letter-spacing: 4px;
 color: #d9cebd;
 font-style: italic;
 }
-/* =========================================
-DÍA 21: CENA PARA NOSOTROS
-========================================= */
 
-.dinner-gift {
-position: relative;
-max-width: 580px;
-margin: 0 auto;
-padding: 50px 35px;
-background:
-linear-gradient(145deg, #eee5d7, #e4d8c5);
-border: 1px solid #b5a58d;
-box-shadow: 4px 8px 22px rgba(53, 68, 56, 0.10);
-}
-
-.dinner-gift::before {
-content: "A NIGHT TO REMEMBER";
-display: block;
-margin-bottom: 25px;
-color: #927e65;
-font-size: 10px;
-letter-spacing: 4px;
-}
-
-.dinner-gift h2 {
-margin-bottom: 20px;
-color: #354438;
-font-size: 36px;
-font-weight: normal;
-line-height: 1.2;
-}
-
-.dinner-gift p {
-margin-bottom: 15px;
-color: #665746;
-font-size: 15px;
-line-height: 1.9;
-}
-
-.dinner-gift::after {
-content: "✦";
-display: block;
-margin-top: 25px;
-color: #94734e;
-font-size: 23px;
-}
 /* =========================================
 DÍA 20: DIEZ COSAS PARA 2027
 ========================================= */
@@ -1693,6 +1649,53 @@ font-size: 16px;
 .plans-item.is-done .plans-text strong {
 color: #8a7962;
 text-decoration: line-through;
+}
+
+/* =========================================
+DÍA 21: CENA PARA NOSOTROS
+========================================= */
+
+.dinner-gift {
+position: relative;
+max-width: 580px;
+margin: 0 auto;
+padding: 50px 35px;
+background:
+linear-gradient(145deg, #eee5d7, #e4d8c5);
+border: 1px solid #b5a58d;
+box-shadow: 4px 8px 22px rgba(53, 68, 56, 0.10);
+}
+
+.dinner-gift::before {
+content: "A NIGHT TO REMEMBER";
+display: block;
+margin-bottom: 25px;
+color: #927e65;
+font-size: 10px;
+letter-spacing: 4px;
+}
+
+.dinner-gift h2 {
+margin-bottom: 20px;
+color: #354438;
+font-size: 36px;
+font-weight: normal;
+line-height: 1.2;
+}
+
+.dinner-gift p {
+margin-bottom: 15px;
+color: #665746;
+font-size: 15px;
+line-height: 1.9;
+}
+
+.dinner-gift::after {
+content: "✦";
+display: block;
+margin-top: 25px;
+color: #94734e;
+font-size: 23px;
 }
 
 /* =========================================
@@ -1826,7 +1829,7 @@ padding: 75px 27px;
 font-size: 32px;
 }
 
-/* GALERÍA (MURAL) */
+/* DÍA 9: GALERÍA (MURAL) */
 
 .mural-wall {
 padding: 14px;
@@ -1883,49 +1886,19 @@ font-size: 24px;
 border-width: 3px;
 }
 
-/* CANCIÓN */
+/* DÍA 2: CANCIÓN */
 
 .song-card {
 padding: 20px;
 }
 
-/* VALES Y REGALOS */
+/* DÍAS 4, 5, 8 Y 12: VALES Y REGALOS */
 
 .voucher-card,
 .physical-card,
 .mission-card,
 .invitation-card {
 padding: 30px 20px;
-}
-
-/* PLAYLIST */
-
-.playlist,
-.wrapped-card {
-padding: 25px 16px;
-}
-
-.playlist-item,
-.track {
-gap: 10px;
-padding: 16px 0;
-align-items: flex-start;
-}
-
-.album-art {
-flex: 0 0 68px;
-width: 68px;
-height: 68px;
-}
-
-.song-information h3,
-.track-info h3 {
-font-size: 14px;
-}
-
-.song-information p,
-.track-info p {
-font-size: 11px;
 }
 
 /* DÍA 13 */
@@ -1966,14 +1939,7 @@ font-size: 23px;
 padding: 28px 20px;
 }
 
-.dinner-gift {
-padding: 35px 22px;
-}
-
-.dinner-gift h2 {
-font-size: 30px;
-}
-}
+/* DÍA 20 */
 
 .plans-card {
 padding: 32px 16px;
@@ -1982,6 +1948,17 @@ padding: 32px 16px;
 .plans-item {
 grid-template-columns: 32px minmax(0, 1fr) 24px;
 gap: 10px;
+}
+
+/* DÍA 21 */
+
+.dinner-gift {
+padding: 35px 22px;
+}
+
+.dinner-gift h2 {
+font-size: 30px;
+}
 }
 
 /* =========================================
@@ -2053,4 +2030,3 @@ animation: none;
 transition: none;
 }
 }
-

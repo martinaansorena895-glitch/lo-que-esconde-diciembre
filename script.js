@@ -953,7 +953,7 @@ card.innerHTML = `
 <span class="invitation-symbol">☕</span>
 <h2>Esta vez invito yo.</h2>
 <p>
-Te espero para compartir una merienda especial.
+Quiero invitarte a una merienda especial.
 </p>
 <p>
 Algo rico, una mesa linda y un rato

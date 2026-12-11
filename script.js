@@ -2,7 +2,7 @@
 CONFIGURACIÓN
 ========================================= */
 
-const PREVIEW_MODE = false;
+const PREVIEW_MODE = true;
 
 
 /* =========================================

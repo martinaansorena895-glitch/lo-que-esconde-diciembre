@@ -50,7 +50,7 @@ CONFIGURACIÓN (PREVIEW_MODE) → ELEMENTOS → REGALOS (surprises)
 CONFIGURACIÓN
 ========================================= */
 
-const PREVIEW_MODE = true;
+const PREVIEW_MODE = false;
 
 
 /* =========================================

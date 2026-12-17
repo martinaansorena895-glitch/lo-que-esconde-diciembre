@@ -1140,7 +1140,7 @@ eyebrow: "1 · Mirar hacia atrás",
 title: "Nuestro pasado",
 questions: [
 "¿Qué momento de este último año te gustaría poder volver a vivir?",
-"¿Qué recuerdo nuestro te hace sonreír cada vez que lo pensás?",
+"¿Qué recuerdo nuestro te hace feliz cada vez que lo pensás?",
 "¿Qué fue algo que no esperabas de nuestra relación?",
 "¿Qué descubriste de mí que no sabías al principio?"
 ]
@@ -1150,7 +1150,7 @@ eyebrow: "2 · Mirarnos hoy",
 title: "Nuestro presente",
 questions: [
 "¿Qué es lo que más disfrutás de nosotros actualmente?",
-"¿Qué pequeña costumbre nuestra te gustaría que nunca perdiéramos?",
+"¿Qué costumbre nuestra te gustaría que nunca perdiéramos?",
 "¿En qué sentís que cambiamos desde que nos conocimos?",
 "¿Hay algo que te gustaría que hiciéramos más seguido?"
 ]

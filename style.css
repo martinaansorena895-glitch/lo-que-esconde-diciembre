@@ -1409,7 +1409,7 @@ DÍA 16: VIDEO / RECUERDO EN MOVIMIENTO
 
 .video-gift {
 width: 100%;
-max-width: 620px;
+max-width: 380px;
 margin: 0 auto;
 padding: 25px;
 background: #354438;
@@ -1420,7 +1420,7 @@ box-shadow: 4px 8px 22px rgba(53, 68, 56, 0.12);
 .video-gift video {
 display: block;
 width: 100%;
-max-height: 65vh;
+max-height: 78vh;
 margin: 0 auto;
 background: #202020;
 object-fit: contain;
@@ -1918,7 +1918,7 @@ padding: 12px;
 }
 
 .video-gift video {
-max-height: 55vh;
+max-height: 72vh;
 }
 
 /* DÍA 17 */
